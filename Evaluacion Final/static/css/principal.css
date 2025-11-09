@@ -1,0 +1,36 @@
+<html, body {
+    height: 100%;
+    margin: 0;
+    background-color: #3C31C7;
+    font-family: Arial, sans-serif;
+}
+
+.contenedor {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    width: 100%;
+    margin-top: 100px;
+}
+
+.card {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 160px;
+    height: 160px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    transition: transform .2s ease;
+}
+
+.card:hover {
+    transform: scale(1.08);
+    cursor: pointer;
+}
+
+.e1 { background-color: #b401b9; }
+.e2 { background-color: #7bc70b; }
